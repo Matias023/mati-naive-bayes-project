@@ -1,0 +1,5 @@
+model,accuracy
+Best_NaiveBayes_MultinomialNB,0.8547486033519553
+LogisticRegression,0.8324022346368715
+RandomForest,0.8268156424581006
+LinearSVC,0.8100558659217877
